@@ -1,0 +1,10 @@
+// NSGA-II defaults. Evaluations = PopSize x (1 + GenNumber).
+PopSize	500	//Population size(an even number)
+GenNumber	50	//Number of generations
+CrossPrb	0.8	//Cross-over probability(between .5-1)
+CrossTyp	1	//Crossover type(1=Simple,2=Uniform X-over)
+Bits		6	//No.of bits assigned to each variable(parameters)
+MutPrb		0.5	//Mutation factor (per-bit rate = factor / 42)
+seed	0.1909550077761997	//Give seed(between 0-1) for random number generation
+M		1000	//Grid intervals, sampled with replacement
+ObjFunc		4|5|6	//0=COD(R2); 1=mCOD(mR2); 2=NSE; 3=mNSE; 4=KGE; 5=PBIAS; 6=RMSE; 7=MAE; 8=SSQR; 9=x2; 10=IOA||

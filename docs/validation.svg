@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 368" width="960" height="368" role="img">
+<title>Geum validation KGE by run, 2018–2022</title>
+<desc>Each point represents one calibration compromise. Outlines mark the two final choices.</desc>
+<rect width="960" height="368" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="34" text-anchor="start" fill="#0068ac" font-size="14" font-weight="700">GEUM   /   2018–2022</text>
+<text x="28" y="66" text-anchor="start" fill="#12334b" font-size="26" font-weight="700">Validation KGE by run</text>
+<circle cx="532" cy="56" r="5.6" fill="#0068ac"/>
+<text x="546" y="61" text-anchor="start" fill="#12334b" font-size="15" font-weight="600">MOPSO</text>
+<rect x="635" y="51" width="10" height="10" fill="#cf580d"/>
+<text x="654" y="61" text-anchor="start" fill="#12334b" font-size="15" font-weight="600">NSGA-II</text>
+<circle cx="759" cy="56" r="9" fill="white" stroke="#12334b" stroke-width="2"/>
+<text x="776" y="61" text-anchor="start" fill="#12334b" font-size="15" font-weight="600">Final selection</text>
+<path d="M82 295.0 H930" stroke="#d8e2ea" stroke-width="1"/>
+<text x="68" y="300.0" text-anchor="end" fill="#49647a" font-size="15" font-weight="400">0.70</text>
+<path d="M82 245.0 H930" stroke="#d8e2ea" stroke-width="1"/>
+<text x="68" y="250.0" text-anchor="end" fill="#49647a" font-size="15" font-weight="400">0.75</text>
+<path d="M82 195.0 H930" stroke="#d8e2ea" stroke-width="1"/>
+<text x="68" y="200.0" text-anchor="end" fill="#49647a" font-size="15" font-weight="400">0.80</text>
+<path d="M82 145.0 H930" stroke="#d8e2ea" stroke-width="1"/>
+<text x="68" y="150.0" text-anchor="end" fill="#49647a" font-size="15" font-weight="400">0.85</text>
+<path d="M82 95.0 H930" stroke="#d8e2ea" stroke-width="1"/>
+<text x="68" y="100.0" text-anchor="end" fill="#49647a" font-size="15" font-weight="400">0.90</text>
+<text x="123" y="320" text-anchor="middle" fill="#49647a" font-size="15" font-weight="400">41300</text>
+<g><title>MOPSO, seed 41300, KGE 0.79073</title>
+<circle cx="114" cy="204.27" r="5.6" fill="#0068ac"/>
+</g>
+<g><title>NSGA-II, seed 41300, KGE 0.74233</title>
+<circle cx="132" cy="252.67" r="10" fill="none" stroke="#12334b" stroke-width="2"/>
+<rect x="127" y="247.67" width="10" height="10" fill="#cf580d"/>
+</g>
+<text x="208" y="320" text-anchor="middle" fill="#49647a" font-size="15" font-weight="400">41301</text>
+<g><title>MOPSO, seed 41301, KGE 0.81297</title>
+<circle cx="199" cy="182.03" r="5.6" fill="#0068ac"/>
+</g>
+<g><title>NSGA-II, seed 41301, KGE 0.76395</title>
+<rect x="212" y="226.05" width="10" height="10" fill="#cf580d"/>
+</g>
+<text x="293" y="320" text-anchor="middle" fill="#49647a" font-size="15" font-weight="400">41302</text>
+<g><title>MOPSO, seed 41302, KGE 0.77679</title>
+<circle cx="284" cy="218.21" r="5.6" fill="#0068ac"/>
+</g>
+<g><title>NSGA-II, seed 41302, KGE 0.77783</title>
+<rect x="297" y="212.17" width="10" height="10" fill="#cf580d"/>
+</g>
+<text x="378" y="320" text-anchor="middle" fill="#49647a" font-size="15" font-weight="400">41303</text>
+<g><title>MOPSO, seed 41303, KGE 0.76969</title>
+<circle cx="369" cy="225.31" r="5.6" fill="#0068ac"/>
+</g>
+<g><title>NSGA-II, seed 41303, KGE 0.78533</title>
+<rect x="382" y="204.67" width="10" height="10" fill="#cf580d"/>
+</g>
+<text x="463" y="320" text-anchor="middle" fill="#49647a" font-size="15" font-weight="400">41304</text>
+<g><title>MOPSO, seed 41304, KGE 0.83399</title>
+<circle cx="454" cy="161.01" r="5.6" fill="#0068ac"/>
+</g>
+<g><title>NSGA-II, seed 41304, KGE 0.75055</title>
+<rect x="467" y="239.45" width="10" height="10" fill="#cf580d"/>
+</g>
+<text x="548" y="320" text-anchor="middle" fill="#49647a" font-size="15" font-weight="400">41305</text>
+<g><title>MOPSO, seed 41305, KGE 0.82539</title>
+<circle cx="539" cy="169.61" r="5.6" fill="#0068ac"/>
+</g>
+<g><title>NSGA-II, seed 41305, KGE 0.76646</title>
+<rect x="552" y="223.54" width="10" height="10" fill="#cf580d"/>
+</g>
+<text x="633" y="320" text-anchor="middle" fill="#49647a" font-size="15" font-weight="400">41306</text>
+<g><title>MOPSO, seed 41306, KGE 0.86943</title>
+<circle cx="624" cy="125.57" r="5.6" fill="#0068ac"/>
+</g>
+<g><title>NSGA-II, seed 41306, KGE 0.78700</title>
+<rect x="637" y="203.0" width="10" height="10" fill="#cf580d"/>
+</g>
+<text x="718" y="320" text-anchor="middle" fill="#49647a" font-size="15" font-weight="400">41307</text>
+<g><title>MOPSO, seed 41307, KGE 0.83464</title>
+<circle cx="709" cy="160.36" r="10" fill="none" stroke="#12334b" stroke-width="2"/>
+<circle cx="709" cy="160.36" r="5.6" fill="#0068ac"/>
+</g>
+<g><title>NSGA-II, seed 41307, KGE 0.73804</title>
+<rect x="722" y="251.95999999999998" width="10" height="10" fill="#cf580d"/>
+</g>
+<text x="803" y="320" text-anchor="middle" fill="#49647a" font-size="15" font-weight="400">41308</text>
+<g><title>MOPSO, seed 41308, KGE 0.77397</title>
+<circle cx="794" cy="221.03" r="5.6" fill="#0068ac"/>
+</g>
+<g><title>NSGA-II, seed 41308, KGE 0.73804</title>
+<rect x="807" y="251.95999999999998" width="10" height="10" fill="#cf580d"/>
+</g>
+<text x="888" y="320" text-anchor="middle" fill="#49647a" font-size="15" font-weight="400">41309</text>
+<g><title>MOPSO, seed 41309, KGE 0.75020</title>
+<circle cx="879" cy="244.8" r="5.6" fill="#0068ac"/>
+</g>
+<g><title>NSGA-II, seed 41309, KGE 0.76040</title>
+<rect x="892" y="229.6" width="10" height="10" fill="#cf580d"/>
+</g>
+<text x="506" y="350" text-anchor="middle" fill="#49647a" font-size="15" font-weight="600">Random seed</text>
+</g></svg>
